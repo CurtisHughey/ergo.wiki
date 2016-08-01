@@ -11,3 +11,4 @@ Welcome to the ergo wiki!  Will give an actual explanation of what's going on in
 * Add some heuristics to prioritize certain moves in MCTS.
 * Pondering (running simulations while opponent thinks)
 * Using the move tree from previous moves
+* Neural network
