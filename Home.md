@@ -4,7 +4,6 @@ Welcome to the ergo wiki!  Will give an actual explanation of what's going on in
 * Resigning (in effect being able to give win/lost estimates, and passing in a disdain configuration)
 * Multi-threaded game simulations
 * Correctness testing of Superko detection
-* Clean up treePolicy (probably split into two functions, one for hashing and one for not)
 * Add undo move for KGS
 * Add cleanup for KGS
 * Add time control handling for KGS
