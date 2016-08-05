@@ -2,7 +2,7 @@ Welcome to the ergo wiki!  Will give an actual explanation of what's going on in
 
 * RAVE
 * Resigning (in effect being able to give win/lost estimates, and passing in a disdain configuration)
-* Multi-threaded game simulations
+* Make multi-threading better (condition variables?).  At any rate, the effect will be better when we do heuristics.
 * Correctness testing of Superko detection
 * Add undo move for KGS
 * Add cleanup for KGS
@@ -11,5 +11,6 @@ Welcome to the ergo wiki!  Will give an actual explanation of what's going on in
 * Pondering (running simulations while opponent thinks)
 * Using the move tree from previous moves
 * Neural network
+* Make the hash value updated through xor's, rather than completely recalculated
 
 If one of these look interesting to tackle on your own, feel free to contact me!
