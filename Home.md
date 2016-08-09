@@ -12,5 +12,6 @@ Welcome to the ergo wiki!  Will give an actual explanation of what's going on in
 * Neural network
 * Make the hash value updated through xor's, rather than completely recalculated
 * Send living/dead stones at end of KGS match
+* Use faster log approximation function in calcReward
 
 If one of these look interesting to tackle on your own, feel free to contact me!
