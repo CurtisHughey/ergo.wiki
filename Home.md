@@ -6,7 +6,7 @@ Welcome to the ergo wiki!  Will give an actual explanation of what's going on in
 * Add undo move for KGS
 * Add cleanup for KGS
 * Add time control handling for KGS
-* Add some heuristics to prioritize certain moves in MCTS
+* Add some heuristics to prioritize certain moves in MCTS (implement patterns)
 * Pondering (running simulations while opponent thinks)
 * Using the move tree from previous moves
 * Neural network
