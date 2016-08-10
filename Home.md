@@ -1,6 +1,6 @@
 Welcome to the ergo wiki!  Will give an actual explanation of what's going on in the program, but for now here's a todo list that I'm working on, in no particular order:
 
-* RAVE
+* AMAF/RAVE
 * Make multi-threading better (condition variables?).  At any rate, the effect will be better when we do heuristics
 * Correctness testing of Superko detection
 * Add undo move for KGS
@@ -14,5 +14,6 @@ Welcome to the ergo wiki!  Will give an actual explanation of what's going on in
 * Send living/dead stones at end of KGS match
 * Use faster log approximation function in calcReward
 * Have the board struct contain much more info e.g. liberties
+* Make uct.c/h comprehensible
 
 If one of these look interesting to tackle on your own, feel free to contact me!
