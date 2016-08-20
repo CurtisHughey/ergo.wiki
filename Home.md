@@ -2,7 +2,6 @@ Welcome to the ergo wiki!  Will give an actual explanation of what's going on in
 
 * Test the AMAF/RAVE implementation.  Probably only will have a noticeable difference when we include patterns
 * Make multi-threading better (condition variables?).  At any rate, the effect will be better when we do heuristics
-* Correctness testing of Superko detection
 * Add undo move for KGS
 * Add cleanup for KGS
 * Add time control handling for KGS
