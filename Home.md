@@ -14,5 +14,6 @@ Welcome to the ergo wiki!  Will give an actual explanation of what's going on in
 * Use faster log approximation function in calcReward
 * Have the board struct contain much more info e.g. liberties
 * Make uct.c/h comprehensible.  In part, pass config further into functions (have to resolve bestChild respect/atRoot stuff)
+* Add graphing to chart performance with different thread counts
 
 If one of these look interesting to tackle on your own, feel free to contact me!
